@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Dupla</title>
+    <link rel="stylesheet" href="_css/_css.css">
+    <button type="button" onclick="pagar()">Pagar</button>
+</head>
+
+
+<body>
+    <script>
+
+
+        let escolhaTamanho = parseInt(prompt("Digite o tamanho do Açai \n" +
+            "P (Pequeno) - R$10,00\n" +
+            "M (Médio) - R$15,00\n" +
+            "G (Grande) - R$20,00"));
+
+
+
+        let formaPagamento = prompt("Escreva a forma de pagameto \n" +
+            "D (Dinheiro) \n" +
+            "C (Cartão)"
+        )
+
+
+        let valor1 = 0;
+        let valor2 = 0;
+        let valor3 = 0;
+
+        if (formaPagamento == "d" || "D") {
+            var troco = parseInt(prompt("Insira o valor que vai pagar"))
+        }
+
+        if (escolhaTamanho == "p" || "P") {
+            valor1 = 10;
+        }
+
+        if (escolhaTamanho == "m" || "M") {
+            valor2 = 15;
+        }
+
+        if (escolhaTamanho == "g" || "G") {
+            valor3 = 20;
+        }
+
+        console.log(valor1);
+        console.log(valor2);
+        console.log(valor3);
+
+        console.log(formaPagamento);
+        console.log(soma1);
+        console.log(soma2);
+        console.log(soma3);
+
+
+    </script>
+</body>
+<div>
+    <table class="escolhaC">
+
+        <tr>
+            <th>Pequeno (P)</th>
+            <th>Médio (M)</th>
+            <th>Grande (G)</th>
+        </tr>
+
+        <!-- imagens -->
+        <tr>
+            <td>
+                <img src="_imagens/_acai1.jpg" alt="">
+            </td>
+
+            <td>
+                <img src="_imagens/_acai3.jpg" alt="">
+            </td>
+
+            <td>
+                <img src="_imagens/_acai2.jpg" alt="">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Valor: R$ 10,00
+            </td>
+
+            <td>
+                Valor: R$ 15,00
+            </td>
+
+            <td>
+                Valor: R$ 20,00
+            </td>
+        </tr>
+    </table>
+
+</html>

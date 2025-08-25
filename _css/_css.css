@@ -1,0 +1,17 @@
+body{
+    background-color: gray;
+}
+
+.escolhaC {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 5px solid purple;
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.escolhaC img {
+    height: 150px;
+    border-radius: 500px;
+}
